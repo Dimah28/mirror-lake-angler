@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mirror Lake Angler</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0a1a24; height: 100%; }
+  body { display: grid; place-items: center; font-family: system-ui, sans-serif; }
+  #wrap { display: grid; gap: 8px; justify-items: center; padding: 12px; }
+  canvas {
+    width: min(1280px, 96vw); height: auto; border-radius: 10px;
+    box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55);
+    touch-action: none; cursor: pointer;
+  }
+  #status { color: #b9d4e2; font-size: 14px; letter-spacing: 0.02em; text-align: center; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="status">Mirror Lake Angler — Space/click: cast, hook, hold to reel &bull; S: tackle shop &bull; 1/2/3: spots &bull; T: time of day</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
+<!-- Mirror Lake Angler: single canvas, module entry at ./src/main.js -->
